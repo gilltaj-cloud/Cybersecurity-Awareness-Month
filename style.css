@@ -1,0 +1,166 @@
+/* Simple, easy-to-read stylesheet
+   Containers are grouped and labeled so you can copy/paste blocks. */
+
+/* Base */
+:root{
+    --bg:#0b1220;
+    --card:#10192b;
+    --text:#e7eefc;
+    --muted: #516176;
+    --accent: #2b8cff;
+    --gap: 16px;
+    --radius: 10px;
+    --maxw: 900px;
+  }
+  *{box-sizing:border-box}
+  html,body{
+    height:100%;
+    margin:0;
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.5
+    }
+  
+
+
+
+
+    
+  /* Layout containers */
+  .container {
+    max-width: var(--maxw);
+    margin: 24px auto;
+    padding: 0 16px;
+  }
+  
+
+
+
+
+
+  /* Navigation */
+  .nav {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:var(--gap);
+    margin-bottom:12px;
+  }
+  .logo{font-weight:700}
+  .nav-links a{margin-left:12px;color:var(--accent);text-decoration:none}
+  
+
+
+
+
+  /* Card */
+  .card {
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:18px;
+    box-shadow: 0 6px 18px rgba(11,27,43,0.06);
+    margin-bottom:16px;
+  }
+  .card.small{padding:12px}
+  .lead{color:var(--muted)}
+  
+
+
+
+
+
+  /* Buttons / actions */
+  .btn {
+    display:inline-block;
+    padding:8px 12px;
+    background:var(--accent);
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+  }
+  .actions .btn + .btn {
+    margin-left:8px
+}
+  
+
+
+
+
+
+  /* Infographic & steps */
+  .infographic{
+    display:
+    flex;flex-direction:column;
+    gap:10px;margin-top:12px
+}
+
+  .step{
+    padding:10px;
+    border-radius:8px;
+    background:#44318b;
+    border:1px solid rgba(11,27,43,0.04)
+}
+  
+
+
+
+
+
+  /* Quiz styles (no JS — use <details>) */
+  .quiz{
+    display:flex;flex-direction:column;
+    gap:12px
+  }
+
+  .q{
+    padding:12px;
+    background:#44318b;
+    border-left:4px solid var(--accent)
+  }
+
+
+  .meta{
+    color:var(--muted);
+    font-size:0.95rem
+  }
+  
+
+
+
+
+
+
+
+  /* Resources and share box */
+  .resources{
+    list-style:none;
+    padding-left:0
+  }
+
+  .resources li{
+    padding:8px 0;
+    border-bottom:1px dashed rgba(11,27,43,0.04)
+  }
+
+  .sharebox{
+    background:#44318b;
+    padding:12px;
+    border-radius:8px;border:1px solid rgba(11,27,43,0.03);
+    overflow:auto
+  }
+  
+
+
+
+  /* Footer */
+  .footer{color:var(--muted);text-align:center;padding:20px 0;font-size:0.9rem}
+  
+  /* Responsive */
+  @media (min-width:800px){
+    .infographic{flex-direction:row}
+    .infographic .step{flex:1}
+    .nav-links a{margin-left:18px}
+  }
+  
